@@ -1,16 +1,16 @@
 {
-  "ultimo_intento_utc": "2026-12-20T08:00:49Z",
+  "ultimo_intento_utc": "2026-12-20T14:19:00Z",
   "estado": "ok",
   "mensaje": "Muestra válida: 2 mercados",
   "tarifa_compra_bps": 10.0,
   "tarifa_venta_bps": 10.0,
   "nota": "Libro BTC-USD unificado en OKX Europa; ejecución simulada taker, no TP real",
   "simbolo_usd": "BTC-USDC",
-  "ultima_muestra_utc": "2026-12-20T08:00:49Z",
-  "muestras_totales": 167,
+  "ultima_muestra_utc": "2026-12-20T14:19:00Z",
+  "muestras_totales": 168,
   "ultima_observacion": {
-    "spread_eur_bps": 1.1919,
+    "spread_eur_bps": 2.4065,
     "spread_usd_bps": 0.0215,
-    "fx": 1.0662
+    "fx": 1.065683
   }
 }
